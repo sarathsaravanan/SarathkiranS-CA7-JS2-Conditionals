@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sarathkiran Saravanan">
+    <title>Bear Ninja Hunter</title>
+</head>
+<body>
+    <h1>Bear Ninja Hunter Game</h1>
+    <p id="game-result">Waiting for game results...</p>
+
+    <script>
+        // introduction part of the game
+        let playerName = prompt("Welcome to Bear Hunter Ninja! Please enter your name to get started:");
+        alert('Hi ' + playerName + '! Let\'s play!!');
+        // player choice 
+        let playerChoice = prompt("Who are you? Bear, Ninja, or Hunter?");
+        const computerChoice = "Bear";
+        // finally, the code to help end the game
+        let finalMessage = `${playerName}, you chose ${playerChoice}! The computer chose ${computerChoice}!`;
+        
+        console.log(finalMessage);
+        document.getElementById("game-result").innerHTML = finalMessage;
+    </script>
+</body>
+</html>
